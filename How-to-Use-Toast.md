@@ -1,6 +1,6 @@
 ## Development
 
-###DynaToast
+### DynaToast
 DependecyContainer
 ```sh
 builder.Services.AddDynToast();
