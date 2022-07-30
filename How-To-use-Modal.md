@@ -9,7 +9,7 @@ Install-Package DynaBlazor
 
 ## Development
 
-DynaGrid
+DynaModal
 
 ```sh
 <DynaBlazor.Component.DynModal @ref="filterModal" OnModalClose="OnFilterModalClose">
